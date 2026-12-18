@@ -38,7 +38,7 @@
     - RequestAccess.cshtml ("/request-access")
     - RequestAccess.cshtml.cs
   - Shared
-    - Layout.cshtml
+    - _Layout.cshtml
   - _ViewImports.cshtml
   - _ViewStart.cshtml
 - Program.cs
