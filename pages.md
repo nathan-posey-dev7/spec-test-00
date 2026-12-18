@@ -1,0 +1,44 @@
+## A site layout
+
+- wwwroot
+  - lib
+     - htmx.js
+- Controllers
+  - ValuesController.cs
+- Middleware
+- Pages
+  - About
+    - _About.cshtml
+    - About.cshtml ("/about")
+    - About.cshtml.cs
+  - Contact
+    - _Contact.cshtml
+    - Contact.cshtml ("/contact")
+    - Contact.cshtml.cs
+  - Disclaimer
+    - _Disclaimer.cshtml
+    - Disclaimer.cshtml ("/disclaimer")
+    - Disclaimer.cshtml.cs
+  - Home
+    - _Home.cshtml
+    - Home.cshtml ("/")
+    - Home.cshtml.cs
+  - Login
+    - _Login.cshtml
+    - Login.cshtml ("/login")
+    - Login.cshtml.cs
+  - Profile
+    - _Profile.cshtml
+    - Profile.cshtml ("/profile")
+    - Profile.cshtml.cs
+    - Profile.cshtml.css
+    - Profile.cshtml.js
+  - RequestAccess
+    - _RequestAccess.cshtml
+    - RequestAccess.cshtml ("/request-access")
+    - RequestAccess.cshtml.cs
+  - Shared
+    - Layout.cshtml
+  - _ViewImports.cshtml
+  - _ViewStart.cshtml
+- Program.cs
